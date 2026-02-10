@@ -1,0 +1,120 @@
+{% extends "base.html" %}
+
+{% block title %}AI Chatbot - Your Smart Assistant{% endblock %}
+
+{% block extra_css %}
+<style>
+    .hero {
+        text-align: center;
+        padding: 4rem 0;
+    }
+
+    .hero h1 {
+        font-size: 3rem;
+        margin-bottom: 1rem;
+        color: var(--text-primary);
+    }
+
+    .hero p {
+        font-size: 1.25rem;
+        color: var(--text-secondary);
+        margin-bottom: 2rem;
+        max-width: 600px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .cta-buttons {
+        display: flex;
+        gap: 1rem;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .features {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 2rem;
+        margin-top: 4rem;
+    }
+
+    .feature-card {
+        background: var(--surface);
+        padding: 2rem;
+        border-radius: 1rem;
+        box-shadow: var(--shadow);
+        transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .feature-card:hover {
+        transform: translateY(-5px);
+        box-shadow: var(--shadow-lg);
+    }
+
+    .feature-icon {
+        font-size: 3rem;
+        margin-bottom: 1rem;
+    }
+
+    .feature-card h3 {
+        margin-bottom: 0.5rem;
+        color: var(--text-primary);
+    }
+
+    .feature-card p {
+        color: var(--text-secondary);
+    }
+</style>
+{% endblock %}
+
+{% block content %}
+<div class="container">
+    <div class="hero">
+        <h1>Welcome to AI Chatbot</h1>
+        <p>Your intelligent assistant powered by advanced AI. Get instant answers, creative solutions, and helpful guidance.</p>
+        
+        <div class="cta-buttons">
+            <a href="/chat" class="btn btn-primary">Try Free Now</a>
+            <a href="/signup" class="btn btn-secondary">Sign Up for More</a>
+        </div>
+    </div>
+
+    <div class="features">
+        <div class="feature-card">
+            <div class="feature-icon">💬</div>
+            <h3>Natural Conversations</h3>
+            <p>Chat naturally with our AI assistant. Ask questions, get suggestions, and explore ideas.</p>
+        </div>
+
+        <div class="feature-card">
+            <div class="feature-icon">🎯</div>
+            <h3>Instant Responses</h3>
+            <p>Get immediate, helpful answers to your questions. No waiting, no hassle.</p>
+        </div>
+
+        <div class="feature-card">
+            <div class="feature-icon">🔒</div>
+            <h3>Secure & Private</h3>
+            <p>Your conversations are secure. Sign up to save your chat history and preferences.</p>
+        </div>
+
+        <div class="feature-card">
+            <div class="feature-icon">🚀</div>
+            <h3>Always Learning</h3>
+            <p>Our AI continuously improves to provide you with better, more accurate responses.</p>
+        </div>
+
+        <div class="feature-card">
+            <div class="feature-icon">💡</div>
+            <h3>Creative Solutions</h3>
+            <p>From brainstorming to problem-solving, get creative assistance when you need it.</p>
+        </div>
+
+        <div class="feature-card">
+            <div class="feature-icon">📱</div>
+            <h3>Works Everywhere</h3>
+            <p>Access your AI assistant from any device, anywhere, anytime.</p>
+        </div>
+    </div>
+</div>
+{% endblock %}
